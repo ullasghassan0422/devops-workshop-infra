@@ -9,7 +9,15 @@ ingress_rules = [
     to_port     = 22
     protocol    = "tcp"
     cidr_blocks = ["0.0.0.0/0"]
+  },
+ {
+    description = "http access from your ip"
+    from_port   = 8080
+    to_port     = 8080
+    protocol    = "tcp"
+    cidr_blocks = ["0.0.0.0/0"]
   }
+    
 
 ]
 instance_name="workshop-jenkins-261100680015"
